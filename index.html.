@@ -1,1 +1,11 @@
-
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Website Sigit</title>
+</head>
+<body>
+    <h1>Halo, saya Sigit!</h1>
+    <p>Selamat datang di website pertama saya.</p>
+    <p>Saya sedang belajar web development.</p>
+</body>
+</html>
