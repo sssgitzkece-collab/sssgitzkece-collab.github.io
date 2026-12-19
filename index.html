@@ -1,11 +1,222 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Website Sigit</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sigit | My Digital Journey</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #080d18;
+    color: #ffffff;
+    line-height: 1.7;
+}
+
+header {
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #0c1424;
+    position: sticky;
+    top: 0;
+}
+
+.logo {
+    color: #38bdf8;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 18px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+section {
+    padding: 80px 10%;
+}
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 7vw, 65px);
+    line-height: 1.2;
+}
+
+.blue {
+    color: #38bdf8;
+}
+
+.hero p {
+    color: #a8b5c9;
+    max-width: 550px;
+    margin: 20px 0;
+}
+
+.btn {
+    display: inline-block;
+    background: #0284c7;
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 7px;
+    width: fit-content;
+}
+
+h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.description {
+    color: #a8b5c9;
+    max-width: 700px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 18px;
+    margin-top: 25px;
+}
+
+.card {
+    background: #111c30;
+    padding: 25px;
+    border: 1px solid #24344d;
+    border-radius: 12px;
+}
+
+.card h3 {
+    color: #38bdf8;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #a8b5c9;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    color: #8492a8;
+    background: #0c1424;
+}
+
+@media(max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0 6px;
+        font-size: 12px;
+    }
+
+    section {
+        padding: 65px 7%;
+    }
+}
+</style>
 </head>
+
 <body>
-    <h1>Halo, saya Sigit!</h1>
-    <p>Selamat datang di website pertama saya.</p>
-    <p>Saya sedang belajar web development.</p>
+
+<header>
+    <div class="logo">SIGIT.</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <p class="blue">WELCOME TO MY PERSONAL WEBSITE</p>
+    <h1>Hello, I'm <span class="blue">Sigit.</span></h1>
+    <h2>Future Web Developer</h2>
+    <p>
+        I'm a student passionate about technology,
+        computers, and web development.
+        This is my digital journey.
+    </p>
+    <a href="#about" class="btn">Discover More →</a>
+</section>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p class="description">
+        Hi! My name is Sigit. I'm a student who loves
+        exploring technology and learning new skills.
+        I'm currently learning programming and web
+        development to build something meaningful.
+    </p>
+</section>
+
+<section id="skills">
+    <h2>My Skills</h2>
+    <p class="description">Things I'm learning and exploring.</p>
+
+    <div class="cards">
+        <div class="card">
+            <h3>HTML</h3>
+            <p>Learning how to structure websites.</p>
+        </div>
+
+        <div class="card">
+            <h3>CSS</h3>
+            <p>Exploring website design and styling.</p>
+        </div>
+
+        <div class="card">
+            <h3>Python</h3>
+            <p>Learning the basics of programming.</p>
+        </div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>My Projects</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>My First Website</h3>
+            <p>My first personal website built using HTML and GitHub Pages.</p>
+        </div>
+
+        <div class="card">
+            <h3>Future Projects</h3>
+            <p>More creative projects coming soon!</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Sigit. Built with passion and curiosity.</p>
+    <p>Keep Learning. Keep Growing.</p>
+</footer>
+
 </body>
 </html>
